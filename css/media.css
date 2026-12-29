@@ -1,0 +1,411 @@
+@media (max-width: 480px) {
+  html {
+    font-size: 16px;
+  }
+
+  .text-none {
+    display: none;
+  }
+
+  .nav-none {
+    display: none;
+  }
+
+  .d-grid {
+    grid-template-columns: 100%;
+    grid-template-areas:
+      "Current-Balance"
+      "Income"
+      "Expenses";
+  }
+
+
+  .dashboard-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "Recent-activities"
+      "Benevolent-dealings"
+      "Monthly-Invoices"
+      "Budget-Overview"
+      "Income-vs-Expenses"
+      "Account-Summary"
+      "Payment-Methods";
+  }
+
+}
+
+@media (min-width: 481px) and (max-width: 575px) {
+  html {
+    font-size: 16px;
+  }
+
+  .nav-none {
+    display: none;
+  }
+
+  .mobile-status-none {
+    display: none;
+  }
+
+  .fd-row {
+    flex-direction: row;
+  }
+
+  .mjc-between {
+    justify-content: space-between;
+  }
+
+  .text2-none {
+    display: none;
+  }
+
+  .nav-text {
+    display: none;
+  }
+
+  .s-gap5 {
+    gap: 5px;
+  }
+
+  .mai-center {
+    align-items: center;
+  }
+
+  .d-grid {
+    grid-template-columns: 100%;
+    grid-template-areas:
+      "Current-Balance"
+      "Income"
+      "Expenses";
+  }
+
+
+  .dashboard-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "Recent-activities"
+      "Benevolent-dealings"
+      "Monthly-Invoices"
+      "Budget-Overview"
+      "Income-vs-Expenses"
+      "Account-Summary"
+      "Payment-Methods";
+  }
+
+}
+
+@media (min-width: 576px) and (max-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+
+  .p-main {
+    padding: 1.5rem;
+  }
+
+  .p-18 {
+    padding: 1.125rem;
+  }
+
+  .fm-18 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24px;
+  }
+
+  .nav-none {
+    display: none;
+  }
+
+  .mobile-status-none {
+    display: none;
+  }
+
+  .fd-row {
+    flex-direction: row;
+  }
+
+  .mjc-between {
+    justify-content: space-between;
+  }
+
+  .nav-text {
+    display: none;
+  }
+
+  .s-gap5 {
+    gap: 5px;
+  }
+
+  .mai-center {
+    align-items: center;
+  }
+
+  .d-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas: "Current-Balance Income Expenses";
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-rows: auto;
+    grid-template-areas:
+      "Recent-activities Recent-activities Recent-activities Recent-activities Recent-activities Recent-activities Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses"
+      "Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings"
+      "Monthly-Invoices Monthly-Invoices Monthly-Invoices Monthly-Invoices Monthly-Invoices Monthly-Invoices Account-Summary Account-Summary Account-Summary Account-Summary Account-Summary Account-Summary"
+      "Budget-Overview Budget-Overview Budget-Overview Budget-Overview Budget-Overview Budget-Overview Payment-Methods Payment-Methods Payment-Methods Payment-Methods Payment-Methods Payment-Methods";
+  }
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
+  html {
+    font-size: 16px;
+  }
+
+  .mobile-status-none {
+    display: none;
+  }
+
+  .p-main {
+    padding: 1.5rem;
+  }
+
+  .lf-27 {
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 30px;
+  }
+
+  .p-18 {
+    padding: 9px;
+  }
+
+  .fd-row {
+    flex-direction: row;
+  }
+
+  .mjc-between {
+    justify-content: space-between;
+  }
+
+  .nav-text {
+    display: none;
+  }
+
+  .s-gap5 {
+    gap: 5px;
+  }
+
+  .mai-center {
+    align-items: center;
+  }
+
+  .d-grid {
+    grid-template-columns: 33.3%;
+    grid-template-areas: "Current-Balance Income Expenses";
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-rows: auto;
+    grid-template-areas:
+      "Recent-activities Recent-activities Recent-activities Recent-activities Recent-activities Recent-activities Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses"
+      "Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings"
+      "Monthly-Invoices Monthly-Invoices Monthly-Invoices Monthly-Invoices Monthly-Invoices Monthly-Invoices Account-Summary Account-Summary Account-Summary Account-Summary Account-Summary Account-Summary"
+      "Budget-Overview Budget-Overview Budget-Overview Budget-Overview Budget-Overview Budget-Overview Payment-Methods Payment-Methods Payment-Methods Payment-Methods Payment-Methods Payment-Methods";
+  }
+}
+
+@media (min-width: 993px) and (max-width: 1200px) {
+  html {
+    font-size: 16px;
+  }
+
+  .jc-start {
+    justify-content: flex-start;
+  }
+
+  .ai-start {
+    align-items: self-start;
+  }
+
+  .side-nav {
+    width: 10%;
+    min-width: fit-content;
+  }
+
+  .lf-27 {
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 30px;
+  }
+
+  .lf-12 {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 18px;
+  }
+
+  .lf-11 {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 16px;
+  }
+
+  .mb-12 {
+    margin-bottom: 12px;
+  }
+
+  .mobile-status-none {
+    display: none;
+  }
+
+  .p-main {
+    padding: 1.5rem;
+  }
+
+  .p-18 {
+    padding: 1.125rem;
+  }
+
+  .fd-row {
+    flex-direction: row;
+  }
+
+  .mjc-between {
+    justify-content: space-between;
+  }
+
+  .s-gap5 {
+    gap: 5px;
+  }
+
+  .mai-center {
+    align-items: center;
+  }
+
+  .logo-icon {
+    height: 42px;
+    width: 42px;
+  }
+
+  .logo-icon img {
+    width: 50%;
+  }
+
+  .d-grid {
+    grid-template-columns: 33.3%;
+    grid-template-areas: "Current-Balance Income Expenses";
+  }
+
+  .dashboard-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-rows: auto;
+    grid-template-areas:
+      "Recent-activities Recent-activities Recent-activities Recent-activities Recent-activities Recent-activities Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses"
+      "Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings"
+      "Monthly-Invoices Monthly-Invoices Monthly-Invoices Monthly-Invoices Monthly-Invoices Monthly-Invoices Account-Summary Account-Summary Account-Summary Account-Summary Account-Summary Account-Summary"
+      "Budget-Overview Budget-Overview Budget-Overview Budget-Overview Budget-Overview Budget-Overview Payment-Methods Payment-Methods Payment-Methods Payment-Methods Payment-Methods Payment-Methods";
+  }
+}
+
+@media (min-width: 1201px) {
+  html {
+    font-size: 16px;
+  }
+
+  .side-nav {
+    width: 10%;
+    min-width: fit-content;
+  }
+
+  .p-12-6 {
+    padding: 12px 6px;
+  }
+
+  .lp-9-6 {
+    padding: 9px 6px;
+  }
+
+  .lf-27 {
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 30px;
+  }
+
+  .lf-12 {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 18px;
+  }
+
+  .lf-11 {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 16px;
+  }
+
+  .p-main {
+    padding: 1.5rem;
+  }
+
+  .p-18 {
+    padding: 1.125rem;
+  }
+
+  .mb-12 {
+    margin-bottom: 12px;
+  }
+
+  .mobile-status-none {
+    display: none;
+  }
+
+  .fd-row {
+    flex-direction: row;
+  }
+
+  .mjc-between {
+    justify-content: space-between;
+  }
+
+  .s-gap5 {
+    gap: 5px;
+  }
+
+  .mai-center {
+    align-items: center;
+  }
+
+  .logo-icon {
+    height: 42px;
+    width: 42px;
+  }
+
+  .logo-icon img {
+    width: 50%;
+  }
+
+  .nav-button {
+    padding: 0.5625rem;
+  }
+
+  .d-grid {
+    grid-template-columns: 33.3%;
+    grid-template-areas: "Current-Balance Income Expenses";
+  }
+
+  .dashboard-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-rows: auto;
+    grid-template-areas:
+      "Recent-activities Recent-activities Recent-activities Recent-activities Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings"
+      "Monthly-Invoices Monthly-Invoices Monthly-Invoices Monthly-Invoices Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings Benevolent-dealings"
+      "Budget-Overview Budget-Overview Budget-Overview Budget-Overview Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses Income-vs-Expenses Payment-Methods Payment-Methods Payment-Methods Payment-Methods"
+      "Budget-Overview Budget-Overview Budget-Overview Budget-Overview Account-Summary Account-Summary Account-Summary Account-Summary Payment-Methods Payment-Methods Payment-Methods Payment-Methods";
+  }
+}
